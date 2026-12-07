@@ -2,7 +2,7 @@
 
 A small React app (Vite) that tracks where your money goes. Add expenses, see the running total, filter by category, delete mistakes, and keep everything after a refresh (saved in `localStorage`).
 
-**Live link:** _add your Netlify/Vercel link here_
+**Live link:** https://expense-tracker-blush-nu-19.vercel.app
 
 ## Features
 
