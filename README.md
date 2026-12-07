@@ -24,7 +24,7 @@ A small React app (Vite) that tracks where your money goes. Add expenses, see th
 
 ```bash
 git clone <your-repo-url>
-cd expense-tracker
+cd Expense-tracker
 npm install
 npm run dev
 ```
